@@ -2,6 +2,8 @@
 
 ## Brainstorming:
 Tasked with creating a game around the theme of vision. I brainstormed a few ideas that related to the theme:
+![Brainstorm](https://media.discordapp.net/attachments/822187451237400588/830104966672547920/BrainStorming.png?width=732&height=502)
+
 * **X-Ray Vision**: See through object to find treasures.
 * **InfraRed**: Top down View. Thief robbing a Museum need to doge camera views and lasers (interact with switched to turn them on/off).
 * **Sniper**: Play as a sniper, Scoped view, shooting duck or bad guys that move at random speeds and directions.
@@ -20,3 +22,8 @@ I eliminated a few ideas after looking up the level of script/coding need to mak
 
 ## Further Concept Development
 
+![Mechanics](https://media.discordapp.net/attachments/822187451237400588/830104969386262568/Sketch_Lens.png?width=732&height=558)![Lens](https://media.discordapp.net/attachments/822187451237400588/830104972766740561/Types_Of_Lens.png)
+
+***
+Level Design
+![Level Concept](https://cdn.discordapp.com/attachments/822187451237400588/830106845355966484/Level_Design.png)
