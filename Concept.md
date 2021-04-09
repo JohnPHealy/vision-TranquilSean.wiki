@@ -5,9 +5,9 @@ Tasked with creating a game around the theme of vision. I brainstormed a few ide
 ![Brainstorm](https://media.discordapp.net/attachments/822187451237400588/830104966672547920/BrainStorming.png?width=732&height=502)
 
 * **X-Ray Vision**: See through object to find treasures.
-* **InfraRed**: Top down View. Thief robbing a Museum need to doge camera views and lasers (interact with switched to turn them on/off).
+* **InfraRed**: Top down View. Thief robbing a Museum need to doge camera views and lasers (interact with switch to turn them on/off).
 * **Sniper**: Play as a sniper, Scoped view, shooting duck or bad guys that move at random speeds and directions.
-* **3D Glasses**: 2d Platformer. Classic red and blue 3D cinema glasses. Toggle off  wearing them to make platforms in the world solid or flat.
+* **3D Glasses**: 2d Platformer. Classic red and blue 3D cinema glasses. Toggle on/off  wearing them to make platforms in the world solid or flat.
 
 ## Research:
 
@@ -22,8 +22,17 @@ I eliminated a few ideas after looking up the level of script/coding need to mak
 
 ## Further Concept Development
 
-![Mechanics](https://media.discordapp.net/attachments/822187451237400588/830104969386262568/Sketch_Lens.png?width=732&height=558)![Lens](https://media.discordapp.net/attachments/822187451237400588/830104972766740561/Types_Of_Lens.png)
+![Mechanics](https://media.discordapp.net/attachments/822187451237400588/830104969386262568/Sketch_Lens.png?width=732&height=558)
+TYPES OF VISION:
+
+**GRAYSCALE**: Bacis layout of game, everything is in black and white. Can get colliectables and use nteractables only in grayscale.
+
+**RED**: tints the screen red, enables platforms to jump on, and opens doors.
+
+**BLUE**: Tints the screen blue: Enables water to float on or jets to climb up with.
+
+**GREEN**:  Work in Progress. 
 
 ***
 Level Design
-![Level Concept](https://cdn.discordapp.com/attachments/822187451237400588/830106845355966484/Level_Design.png)
+![Level Design](https://cdn.discordapp.com/attachments/822187451237400588/830109063902658651/Level_Design.png)
