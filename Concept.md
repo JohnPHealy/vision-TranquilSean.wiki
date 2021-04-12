@@ -16,11 +16,14 @@ I eliminated a few ideas after looking up the level of script/coding need to mak
 * **X-Ray Vision**: CANCELLED Didn't seem like fun to do.
 * **Sniper**: CANCELLED Loss interest in this concept
 
-* **Stealth **: I watched some videos on Field of view and raycasts. Interested to see how it works.
+* **Stealth**: I watched some videos on Field of view and raycasts. Interested to see how it works.
 * **3D Glasses**: I Tested out and believe I have the tools to make this concept work. 
 
 
 ## Further Concept Development
 
 ![](https://cdn.discordapp.com/attachments/822187451237400588/830606967528489060/unknown.png)
+
 ![](https://cdn.discordapp.com/attachments/822187451237400588/830608645494407168/unknown.png)
+
+Video of early gameplay and field o[Video:](https://www.youtube.com/watch?v=r4SVjLrOlp4)
