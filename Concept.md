@@ -26,4 +26,4 @@ I eliminated a few ideas after looking up the level of script/coding need to mak
 
 ![](https://cdn.discordapp.com/attachments/822187451237400588/830608645494407168/unknown.png)
 
-Video of early gameplay and field o[Video:](https://www.youtube.com/watch?v=r4SVjLrOlp4)
+Video of early gameplay and field of View [Video:](https://www.youtube.com/watch?v=r4SVjLrOlp4)
