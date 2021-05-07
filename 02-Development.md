@@ -1,8 +1,20 @@
 # Development
 
+### Packages
+
+![Packages](https://cdn.discordapp.com/attachments/808853166358790167/840241646456012810/unknown.png)
+
+For this assignment, I installed **Post Processsing**, **Universal RP**, **Cinemachine** and **TextMeshPro** into the project.
+
+I never used Universal RP before, it was perfect tool to set the tone of my game. Its made working with the lights simpler.
+
+***
+
 ### Level Layout.
 
 The level layout has change multiple times, I originally had one long corridor, but decided to use multiple floors to break up the gameplay.
+
+![Origin](https://media.discordapp.net/attachments/808853166358790167/840234531239624714/unknown.png?width=676&height=676)
 
 Using teleporting code to pop player between floors.
 
@@ -21,16 +33,16 @@ This area hold the **"PC"** player needs to use to **turn off cameras** in top f
 
 ![Top](https://media.discordapp.net/attachments/808853166358790167/840233346410872873/unknown.png)
 
-Top Floor, Is blocked by Cameras needs a blue key to access last green key and finish the game.
+Top Floor, Is blocked by **Cameras **needs a **blue key** to access last key and finish the game.
 Players see this area early in game, but they cant explore.
 
 ***
 
-### Keys
+### Keys & Door System
 
 ![](https://cdn.discordapp.com/attachments/808853166358790167/840228964911677450/Key.png)
 
-Originally I had one collectable key item for the doors. But I found during some playtesting, people would sick/bypass some areas and get kinda lost.
+Originally I had one collectable key item for the doors. But I found during some playtesting, people would bypass some areas and get kind of lost.
 
 To fix this issues I wanted to use multiple types of Key/Door system to help guide the player. Below is the 4 different coloured keys. Show on UI.
 
