@@ -54,7 +54,11 @@ To fix this issues I wanted to use multiple types of Key/Door system to help gui
 
 ![Cam.](https://cdn.discordapp.com/attachments/808853166358790167/840240253402742857/unknown.png)
 
-I wanted to add and interaction for the player. Using a PC and UI would pop up and allow player to click a button to turn off the cameras on the top floor.
+I wanted to add and interaction for the player. Using a PC and UI.
+
+A screen would pop up when player is need PC with a click a button to turn off the cameras on the top floor.
+
+This took far too much of my time. When I tried to implement with multiple other cameras it would fail. 
 
 ![UI](https://media.discordapp.net/attachments/808853166358790167/840232857121194004/unknown.png?width=720&height=400)
 
