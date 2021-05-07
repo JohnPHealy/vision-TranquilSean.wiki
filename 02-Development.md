@@ -12,12 +12,11 @@ I never used Universal RP before, it was perfect tool to set the tone of my game
 
 ### Level Layout.
 
-The level layout has change multiple times, I originally had one long corridor, but decided to use multiple floors to break up the gameplay.
-
-
-![Origin](https://media.discordapp.net/attachments/808853166358790167/840234531239624714/unknown.png?width=676&height=676)
+The level layout has change multiple times, I originally had one long corridor, but decided to use multiple floors to break up the gameplay. 
 
 Using teleporting code to pop player between floors.
+
+![Origin](https://media.discordapp.net/attachments/808853166358790167/840234531239624714/unknown.png?width=676&height=676)
 
 ![Start](https://cdn.discordapp.com/attachments/808853166358790167/840233274780811324/unknown.png)
 
